@@ -1,0 +1,11 @@
+# Audio processing
+pydub>=0.25.1
+
+# Speaker diarization
+pyannote.audio>=3.1.0
+
+# Language detection via Whisper
+openai-whisper>=20231117
+
+# Environment variable loading
+python-dotenv>=1.0.0

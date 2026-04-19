@@ -1,0 +1,55 @@
+# Environment & secrets
+.env
+*.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+.venv/
+venv/
+env/
+ENV/
+
+# Audio files (input and generated)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.webm
+
+# Generated run output directories
+speaker_segments_run_*/
+speaker_segments/
+merged_segments/
+
+# Diarization output files
+*.rttm
+lang_results.json
+
+# HuggingFace model cache
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
